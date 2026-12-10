@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Roll Call Field Guide | Guest demo</title>
+  <link rel="icon" type="image/png" href="us-flag.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="snapshot.js" defer></script>
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap nav">
+      <a class="wordmark" href="index.html"><img class="flag" src="us-flag.png" width="38" height="20" alt="U.S. flag"><span><strong>Roll Call</strong> Field Guide</span></a>
+      <nav class="header-links" aria-label="Main navigation">
+        <a class="navlink" href="what-i-care-about.html">What I Care About</a>
+        <a class="navlink" href="issues.html">The Issues</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="demo-banner"><strong>Guest demo.</strong> Explore selected official votes from December 2026. Choose an example ZIP to try the tracker.</p>
+    <section class="hero home-hero demo-hero">
+      <p class="eyebrow">U.S. CONGRESS / VOTE TRACKER</p>
+      <h1>Who voted<br>for what?</h1>
+      <p class="intro">Choose an example district, then see how its members voted and what each vote decided.</p>
+      <form id="demo-lookup" class="demo-lookup">
+        <label for="demo-postal">Example ZIP code</label>
+        <div class="actions">
+          <select id="demo-postal" required>
+            <option value="">Choose an example</option>
+            <option value="08540">08540 · Princeton area, New Jersey</option>
+            <option value="10001">10001 · Manhattan, New York</option>
+          </select>
+          <button type="submit">Find officials <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+    </section>
+    <section id="demo-results" hidden aria-labelledby="officials-title">
+      <div class="section-head">
+        <h2 id="officials-title" tabindex="-1">Example members of Congress</h2>
+        <a href="https://www.house.gov/representatives/find-your-representative">Official address lookup ↗</a>
+      </div>
+      <p id="demo-districts" class="notice"></p>
+      <div id="demo-members" class="members" aria-label="Select a member"></div>
+      <div id="demo-votes"></div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <span>Roll Call Field Guide</span>
+    <div><a href="https://www.senate.gov/legislative/HowTo/how_to_votes.htm">About roll calls ↗</a><a href="https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html">Census</a><a href="https://clerk.house.gov/Votes">House Clerk</a><a href="https://www.senate.gov/legislative/votes_new.htm">U.S. Senate</a><a href="https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_The_United_States_Capitol_Dome.jpg">Photo credit</a></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>What I Care About | Roll Call Field Guide</title>
+  <link rel="icon" type="image/png" href="us-flag.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="quiz.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap nav">
+      <a class="wordmark" href="index.html"><img class="flag" src="us-flag.png" width="38" height="20" alt="U.S. flag"><span><strong>Roll Call</strong> Field Guide</span></a>
+      <nav class="header-links" aria-label="Main navigation">
+        <a class="navlink" href="what-i-care-about.html" aria-current="page">What I Care About</a>
+        <a class="navlink" href="issues.html">The Issues</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap learning">
+    <section class="hero learning-hero">
+      <h1>What I Care About</h1>
+      <p class="intro">Where do you stand on 35 U.S. policy questions? Pick the closest answer, choose “it depends,” or skip any question. Your answers stay on this page.</p>
+    </section>
+    <nav class="topic-index quiz-index" aria-label="Jump to a quiz section">
+      <a href="#household">Economy, work, and retirement</a>
+      <a href="#health-family">Health and family</a>
+      <a href="#rights">Rights, justice, and immigration</a>
+      <a href="#government">Elections and government</a>
+      <a href="#public">Education, climate, and technology</a>
+      <a href="#world">Trade, defense, and foreign affairs</a>
+      <a href="#quiz-progress">Review answers</a>
+    </nav>
+    <form id="issue-quiz" method="post">
+      <section id="household" class="quiz-section" aria-labelledby="household-title">
+        <h2 id="household-title">Economy, work, and retirement</h2>
+      <fieldset class="quiz-question" id="q-budget" data-topic="budget" data-title="Taxes and public spending" aria-describedby="prompt-budget">
+        <legend>Taxes and public spending</legend>
+        <p id="prompt-budget">If federal taxes and services were changing together, which direction would you generally prefer?</p>
+        <a class="caption" href="issues.html#budget" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="budget" value="0"><span>Reduce federal taxes and reduce public spending.</span></label>
+        <label class="quiz-choice"><input type="radio" name="budget" value="1"><span>Keep the overall levels of federal taxes and spending about the same.</span></label>
+        <label class="quiz-choice"><input type="radio" name="budget" value="2"><span>Increase federal taxes and expand public spending.</span></label>
+        <label class="quiz-choice"><input type="radio" name="budget" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-prices" data-topic="prices" data-title="Prices and the cost of living" aria-describedby="prompt-prices">
+        <legend>Prices and the cost of living</legend>
+        <p id="prompt-prices">Which response to high household costs would you prioritize?</p>
+        <a class="caption" href="issues.html#prices" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="prices" value="0"><span>Expand targeted financial assistance for households facing high costs.</span></label>
+        <label class="quiz-choice"><input type="radio" name="prices" value="1"><span>Reduce barriers to producing and selling more goods and services.</span></label>
+        <label class="quiz-choice"><input type="radio" name="prices" value="2"><span>Reduce the federal deficit to limit pressure on demand over time.</span></label>
+        <label class="quiz-choice"><input type="radio" name="prices" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-wages" data-topic="wages" data-title="Minimum wage" aria-describedby="prompt-wages">
+        <legend>Minimum wage</legend>
+        <p id="prompt-wages">What should happen to the federal minimum wage?</p>
+        <a class="caption" href="issues.html#wages" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="wages" value="0"><span>Keep the federal minimum wage at its current level.</span></label>
+        <label class="quiz-choice"><input type="radio" name="wages" value="1"><span>Raise the federal minimum wage by a fixed amount.</span></label>
+        <label class="quiz-choice"><input type="radio" name="wages" value="2"><span>Raise the federal minimum wage and adjust it automatically for inflation.</span></label>
+        <label class="quiz-choice"><input type="radio" name="wages" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-housing" data-topic="housing" data-title="Housing affordability" aria-describedby="prompt-housing">
+        <legend>Housing affordability</legend>
+        <p id="prompt-housing">Which federal approach to rising rental costs would you prioritize?</p>
+        <a class="caption" href="issues.html#housing" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="housing" value="0"><span>Leave new housing affordability measures mainly to state and local governments.</span></label>
+        <label class="quiz-choice"><input type="radio" name="housing" value="1"><span>Prioritize federal incentives for communities that allow more homes to be built.</span></label>
+        <label class="quiz-choice"><input type="radio" name="housing" value="2"><span>Expand rental assistance so more eligible households can afford available homes.</span></label>
+        <label class="quiz-choice"><input type="radio" name="housing" value="3"><span>Fund construction or preservation of more homes with rents set below market rates.</span></label>
+        <label class="quiz-choice"><input type="radio" name="housing" value="4"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-leave" data-topic="leave" data-title="Paid family and medical leave" aria-describedby="prompt-leave">
+        <legend>Paid family and medical leave</legend>
+        <p id="prompt-leave">How should workers get paid time off to care for family or recover from a serious illness?</p>
+        <a class="caption" href="issues.html#leave" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="leave" value="0"><span>Leave paid benefits to employers, workers, and states, without a new federal paid leave program.</span></label>
+        <label class="quiz-choice"><input type="radio" name="leave" value="1"><span>Offer federal tax incentives to employers that provide paid leave voluntarily.</span></label>
+        <label class="quiz-choice"><input type="radio" name="leave" value="2"><span>Require employers to provide a minimum amount of paid leave, with exemptions set by law.</span></label>
+        <label class="quiz-choice"><input type="radio" name="leave" value="3"><span>Create a federal insurance program that pays part of workers’ wages during qualifying leave.</span></label>
+        <label class="quiz-choice"><input type="radio" name="leave" value="4"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-childcare" data-topic="childcare" data-title="Child care affordability" aria-describedby="prompt-childcare">
+        <legend>Child care affordability</legend>
+        <p id="prompt-childcare">Which federal approach to child care costs would you prioritize?</p>
+        <a class="caption" href="issues.html#childcare" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="childcare" value="0"><span>Keep federal assistance at about its current level.</span></label>
+        <label class="quiz-choice"><input type="radio" name="childcare" value="1"><span>Increase help for families with lower incomes to pay for care.</span></label>
+        <label class="quiz-choice"><input type="radio" name="childcare" value="2"><span>Make federally subsidized child care available to a broader range of families.</span></label>
+        <label class="quiz-choice"><input type="radio" name="childcare" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-retirement" data-topic="retirement" data-title="Social Security" aria-describedby="prompt-retirement">
+        <legend>Social Security</legend>
+        <p id="prompt-retirement">If Congress needed to improve Social Security’s long-term finances, what would you emphasize?</p>
+        <a class="caption" href="issues.html#retirement" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="retirement" value="0"><span>Raise more payroll tax revenue while keeping scheduled benefits.</span></label>
+        <label class="quiz-choice"><input type="radio" name="retirement" value="1"><span>Reduce the growth of future benefits while keeping payroll tax rates roughly the same.</span></label>
+        <label class="quiz-choice"><input type="radio" name="retirement" value="2"><span>Combine revenue increases with changes to future benefits.</span></label>
+        <label class="quiz-choice"><input type="radio" name="retirement" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      </section>
+      <section id="health-family" class="quiz-section" aria-labelledby="health-family-title">
+        <h2 id="health-family-title">Health and family</h2>
+      <fieldset class="quiz-question" id="q-health" data-topic="health" data-title="Health coverage" aria-describedby="prompt-health">
+        <legend>Health coverage</legend>
+        <p id="prompt-health">How should the federal government approach health insurance coverage?</p>
+        <a class="caption" href="issues.html#health" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="health" value="0"><span>Reduce federal coverage spending and rely more on private insurance and state decisions.</span></label>
+        <label class="quiz-choice"><input type="radio" name="health" value="1"><span>Keep the current balance of employer plans, private insurance, and public programs.</span></label>
+        <label class="quiz-choice"><input type="radio" name="health" value="2"><span>Add a government-run insurance option that people could choose alongside private plans.</span></label>
+        <label class="quiz-choice"><input type="radio" name="health" value="3"><span>Provide a single public plan for core health coverage, with private insurance available for supplemental coverage.</span></label>
+        <label class="quiz-choice"><input type="radio" name="health" value="4"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-medicare" data-topic="medicare" data-title="Medicare costs and benefits" aria-describedby="prompt-medicare">
+        <legend>Medicare costs and benefits</legend>
+        <p id="prompt-medicare">Which change should Congress prioritize for Medicare?</p>
+        <a class="caption" href="issues.html#medicare" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="medicare" value="0"><span>Keep benefits roughly as they are and focus on slowing program spending.</span></label>
+        <label class="quiz-choice"><input type="radio" name="medicare" value="1"><span>Reduce enrollees’ out-of-pocket costs for services already covered.</span></label>
+        <label class="quiz-choice"><input type="radio" name="medicare" value="2"><span>Expand covered services, such as routine dental, vision, or hearing care.</span></label>
+        <label class="quiz-choice"><input type="radio" name="medicare" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-mental-health" data-topic="mental-health" data-title="Mental health care" aria-describedby="prompt-mental-health">
+        <legend>Mental health care</legend>
+        <p id="prompt-mental-health">Which improvement in mental health care would you prioritize?</p>
+        <a class="caption" href="issues.html#mental-health" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="mental-health" value="0"><span>Strengthen enforcement of insurance coverage rules.</span></label>
+        <label class="quiz-choice"><input type="radio" name="mental-health" value="1"><span>Expand training and recruitment for providers in underserved communities.</span></label>
+        <label class="quiz-choice"><input type="radio" name="mental-health" value="2"><span>Expand community crisis response and stabilization services.</span></label>
+        <label class="quiz-choice"><input type="radio" name="mental-health" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-public-health" data-topic="public-health" data-title="Public health emergencies" aria-describedby="prompt-public-health">
+        <legend>Public health emergencies</legend>
+        <p id="prompt-public-health">During a serious disease outbreak, what approach should public officials generally take?</p>
+        <a class="caption" href="issues.html#public-health" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="public-health" value="0"><span>Prefer voluntary guidance and individual decisions.</span></label>
+        <label class="quiz-choice"><input type="radio" name="public-health" value="1"><span>Use limited requirements in settings where people face especially high risks.</span></label>
+        <label class="quiz-choice"><input type="radio" name="public-health" value="2"><span>Allow broader temporary requirements when specified public health thresholds are met.</span></label>
+        <label class="quiz-choice"><input type="radio" name="public-health" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-abortion" data-topic="abortion" data-title="Abortion policy" aria-describedby="prompt-abortion">
+        <legend>Abortion policy</legend>
+        <p id="prompt-abortion">Which approach to abortion law comes closest to your view?</p>
+        <a class="caption" href="issues.html#abortion" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="abortion" value="0"><span>Generally permit abortion, with medical decisions made by patients and clinicians.</span></label>
+        <label class="quiz-choice"><input type="radio" name="abortion" value="1"><span>Permit abortion up to a specified point in pregnancy, with exceptions after that point.</span></label>
+        <label class="quiz-choice"><input type="radio" name="abortion" value="2"><span>Generally prohibit abortion, with specified exceptions.</span></label>
+        <label class="quiz-choice"><input type="radio" name="abortion" value="3"><span>Prohibit abortion in all or nearly all circumstances.</span></label>
+        <label class="quiz-choice"><input type="radio" name="abortion" value="4"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      </section>
+      <section id="rights" class="quiz-section" aria-labelledby="rights-title">
+        <h2 id="rights-title">Rights, justice, and immigration</h2>
+      <fieldset class="quiz-question" id="q-firearms" data-topic="firearms" data-title="Firearm policy" aria-describedby="prompt-firearms">
+        <legend>Firearm policy</legend>
+        <p id="prompt-firearms">Which approach to private firearm ownership comes closest to your view?</p>
+        <a class="caption" href="issues.html#firearms" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="firearms" value="0"><span>Allow private firearm ownership without restrictions.</span></label>
+        <label class="quiz-choice"><input type="radio" name="firearms" value="1"><span>Keep current firearm rules in place.</span></label>
+        <label class="quiz-choice"><input type="radio" name="firearms" value="2"><span>Keep private ownership legal and expand requirements such as background checks and defined eligibility checks related to mental health.</span></label>
+        <label class="quiz-choice"><input type="radio" name="firearms" value="3"><span>Prohibit private firearm ownership.</span></label>
+        <label class="quiz-choice"><input type="radio" name="firearms" value="4"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-police" data-topic="police" data-title="Policing and crisis response" aria-describedby="prompt-police">
+        <legend>Policing and crisis response</legend>
+        <p id="prompt-police">If a community could fund one public safety improvement first, what would you choose?</p>
+        <a class="caption" href="issues.html#police" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="police" value="0"><span>Increase police staffing for patrols and investigations.</span></label>
+        <label class="quiz-choice"><input type="radio" name="police" value="1"><span>Increase funding for police training, accountability, and independent oversight.</span></label>
+        <label class="quiz-choice"><input type="radio" name="police" value="2"><span>Expand non-police response teams for selected mental health and welfare calls.</span></label>
+        <label class="quiz-choice"><input type="radio" name="police" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-sentencing" data-topic="sentencing" data-title="Federal drug sentencing" aria-describedby="prompt-sentencing">
+        <legend>Federal drug sentencing</legend>
+        <p id="prompt-sentencing">How should Congress handle mandatory minimum prison terms for federal drug offenses?</p>
+        <a class="caption" href="issues.html#sentencing" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="sentencing" value="0"><span>Expand mandatory minimums to cover more federal drug offenses.</span></label>
+        <label class="quiz-choice"><input type="radio" name="sentencing" value="1"><span>Keep the current mandatory minimums and exceptions.</span></label>
+        <label class="quiz-choice"><input type="radio" name="sentencing" value="2"><span>Keep minimums for selected offenses and give judges more discretion in other cases.</span></label>
+        <label class="quiz-choice"><input type="radio" name="sentencing" value="3"><span>Remove mandatory minimums for federal drug offenses and let judges sentence within the remaining legal limits.</span></label>
+        <label class="quiz-choice"><input type="radio" name="sentencing" value="4"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-death-penalty" data-topic="death-penalty" data-title="Death penalty" aria-describedby="prompt-death-penalty">
+        <legend>Death penalty</legend>
+        <p id="prompt-death-penalty">How should the law treat the death penalty?</p>
+        <a class="caption" href="issues.html#death-penalty" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="death-penalty" value="0"><span>Keep it available for offenses that currently qualify.</span></label>
+        <label class="quiz-choice"><input type="radio" name="death-penalty" value="1"><span>Keep it available for a narrower set of offenses or under stricter safeguards.</span></label>
+        <label class="quiz-choice"><input type="radio" name="death-penalty" value="2"><span>Replace it with non-death sentences.</span></label>
+        <label class="quiz-choice"><input type="radio" name="death-penalty" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-immigration" data-topic="immigration" data-title="Legal immigration" aria-describedby="prompt-immigration">
+        <legend>Legal immigration</legend>
+        <p id="prompt-immigration">How should the U.S. change opportunities for permanent legal immigration?</p>
+        <a class="caption" href="issues.html#immigration" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="immigration" value="0"><span>Reduce the number of people admitted in categories with annual limits.</span></label>
+        <label class="quiz-choice"><input type="radio" name="immigration" value="1"><span>Keep overall admission levels and the existing categories about the same.</span></label>
+        <label class="quiz-choice"><input type="radio" name="immigration" value="2"><span>Keep overall admission levels similar and shift more places toward employment-based categories.</span></label>
+        <label class="quiz-choice"><input type="radio" name="immigration" value="3"><span>Increase the number of available places for family and employment immigration.</span></label>
+        <label class="quiz-choice"><input type="radio" name="immigration" value="4"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-border" data-topic="border" data-title="Border enforcement and asylum" aria-describedby="prompt-border">
+        <legend>Border enforcement and asylum</legend>
+        <p id="prompt-border">If additional funding were available at the border, what would you prioritize?</p>
+        <a class="caption" href="issues.html#border" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="border" value="0"><span>Expand personnel and equipment for detection and enforcement.</span></label>
+        <label class="quiz-choice"><input type="radio" name="border" value="1"><span>Increase staffing for ports of entry and initial processing.</span></label>
+        <label class="quiz-choice"><input type="radio" name="border" value="2"><span>Increase case-processing capacity to resolve asylum claims sooner.</span></label>
+        <label class="quiz-choice"><input type="radio" name="border" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-civil-rights" data-topic="civil-rights" data-title="Civil rights enforcement" aria-describedby="prompt-civil-rights">
+        <legend>Civil rights enforcement</legend>
+        <p id="prompt-civil-rights">What should the federal government prioritize in enforcing civil rights protections?</p>
+        <a class="caption" href="issues.html#civil-rights" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="civil-rights" value="0"><span>Focus enforcement on investigating specific complaints under existing protections.</span></label>
+        <label class="quiz-choice"><input type="radio" name="civil-rights" value="1"><span>Add investigators and improve access to the complaint process.</span></label>
+        <label class="quiz-choice"><input type="radio" name="civil-rights" value="2"><span>Add proactive reviews in sectors where there is evidence of recurring violations.</span></label>
+        <label class="quiz-choice"><input type="radio" name="civil-rights" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-lgbtq" data-topic="lgbtq" data-title="LGBTQ nondiscrimination protections" aria-describedby="prompt-lgbtq">
+        <legend>LGBTQ nondiscrimination protections</legend>
+        <p id="prompt-lgbtq">How should Congress approach nondiscrimination rules covering sexual orientation and gender identity?</p>
+        <a class="caption" href="issues.html#lgbtq" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="lgbtq" value="0"><span>Leave the current mix of federal and state protections in place.</span></label>
+        <label class="quiz-choice"><input type="radio" name="lgbtq" value="1"><span>Create explicit federal protections for employment and housing.</span></label>
+        <label class="quiz-choice"><input type="radio" name="lgbtq" value="2"><span>Create explicit federal protections for employment, housing, and public-facing businesses.</span></label>
+        <label class="quiz-choice"><input type="radio" name="lgbtq" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-religion" data-topic="religion" data-title="Religion and government" aria-describedby="prompt-religion">
+        <legend>Religion and government</legend>
+        <p id="prompt-religion">Which approach should public schools emphasize for voluntary student religious groups?</p>
+        <a class="caption" href="issues.html#religion" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="religion" value="0"><span>Apply the same access rules used for other student groups.</span></label>
+        <label class="quiz-choice"><input type="radio" name="religion" value="1"><span>Provide additional accommodations where practical for religious activities.</span></label>
+        <label class="quiz-choice"><input type="radio" name="religion" value="2"><span>Use stricter safeguards against the appearance of school sponsorship.</span></label>
+        <label class="quiz-choice"><input type="radio" name="religion" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      </section>
+      <section id="government" class="quiz-section" aria-labelledby="government-title">
+        <h2 id="government-title">Elections and government</h2>
+      <fieldset class="quiz-question" id="q-voting" data-topic="voting" data-title="Voting by mail" aria-describedby="prompt-voting">
+        <legend>Voting by mail</legend>
+        <p id="prompt-voting">How should voters be able to use mail ballots in public elections?</p>
+        <a class="caption" href="issues.html#voting" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="voting" value="0"><span>Make voters eligible for mail ballots only for specified reasons, such as illness or travel.</span></label>
+        <label class="quiz-choice"><input type="radio" name="voting" value="1"><span>Keep the current mail-ballot rules in my state.</span></label>
+        <label class="quiz-choice"><input type="radio" name="voting" value="2"><span>Let any eligible voter request a mail ballot without giving a reason.</span></label>
+        <label class="quiz-choice"><input type="radio" name="voting" value="3"><span>Automatically send a mail ballot to each active registered voter, with an in-person option available.</span></label>
+        <label class="quiz-choice"><input type="radio" name="voting" value="4"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-campaign-finance" data-topic="campaign-finance" data-title="Money in elections" aria-describedby="prompt-campaign-finance">
+        <legend>Money in elections</legend>
+        <p id="prompt-campaign-finance">Which campaign-finance reform would you prioritize?</p>
+        <a class="caption" href="issues.html#campaign-finance" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="campaign-finance" value="0"><span>Keep the current federal rules and focus on enforcing them.</span></label>
+        <label class="quiz-choice"><input type="radio" name="campaign-finance" value="1"><span>Expand public reporting of major sources of campaign-related spending.</span></label>
+        <label class="quiz-choice"><input type="radio" name="campaign-finance" value="2"><span>Offer voluntary public matching funds for small donations to federal candidates.</span></label>
+        <label class="quiz-choice"><input type="radio" name="campaign-finance" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-speech" data-topic="speech" data-title="Free speech and the press" aria-describedby="prompt-speech">
+        <legend>Free speech and the press</legend>
+        <p id="prompt-speech">How should Congress approach reporters’ protection for confidential sources in federal proceedings?</p>
+        <a class="caption" href="issues.html#speech" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="speech" value="0"><span>Leave disclosure questions to existing rules and case-by-case court decisions.</span></label>
+        <label class="quiz-choice"><input type="radio" name="speech" value="1"><span>Create a federal protection with specified exceptions for serious circumstances.</span></label>
+        <label class="quiz-choice"><input type="radio" name="speech" value="2"><span>Create broad federal protection with very limited exceptions.</span></label>
+        <label class="quiz-choice"><input type="radio" name="speech" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-courts" data-topic="courts" data-title="Supreme Court tenure" aria-describedby="prompt-courts">
+        <legend>Supreme Court tenure</legend>
+        <p id="prompt-courts">Which tenure rule would you prefer for future Supreme Court justices?</p>
+        <a class="caption" href="issues.html#courts" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="courts" value="0"><span>Keep the existing tenure system.</span></label>
+        <label class="quiz-choice"><input type="radio" name="courts" value="1"><span>Set a fixed term for active Supreme Court service.</span></label>
+        <label class="quiz-choice"><input type="radio" name="courts" value="2"><span>Set a mandatory retirement age.</span></label>
+        <label class="quiz-choice"><input type="radio" name="courts" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      </section>
+      <section id="public" class="quiz-section" aria-labelledby="public-title">
+        <h2 id="public-title">Education, climate, and technology</h2>
+      <fieldset class="quiz-question" id="q-schools" data-topic="schools" data-title="School choice" aria-describedby="prompt-schools">
+        <legend>School choice</legend>
+        <p id="prompt-schools">How should states use public funding to give families schooling options?</p>
+        <a class="caption" href="issues.html#schools" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="schools" value="0"><span>Keep funding focused on schools operated by local public school districts.</span></label>
+        <label class="quiz-choice"><input type="radio" name="schools" value="1"><span>Expand options within the public system, such as public charter schools or transfers between districts.</span></label>
+        <label class="quiz-choice"><input type="radio" name="schools" value="2"><span>Allow some families to use public funds for private-school tuition based on criteria such as income.</span></label>
+        <label class="quiz-choice"><input type="radio" name="schools" value="3"><span>Make public funds for private-school tuition available to families broadly.</span></label>
+        <label class="quiz-choice"><input type="radio" name="schools" value="4"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-energy" data-topic="energy" data-title="Electricity policy" aria-describedby="prompt-energy">
+        <legend>Electricity policy</legend>
+        <p id="prompt-energy">What role should the federal government play in shifting U.S. electricity toward lower-emission sources?</p>
+        <a class="caption" href="issues.html#energy" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="energy" value="0"><span>Reduce federal incentives and requirements for shifting electricity sources.</span></label>
+        <label class="quiz-choice"><input type="radio" name="energy" value="1"><span>Keep current federal incentives and requirements about the same.</span></label>
+        <label class="quiz-choice"><input type="radio" name="energy" value="2"><span>Expand federal incentives for lower-emission sources.</span></label>
+        <label class="quiz-choice"><input type="radio" name="energy" value="3"><span>Set stronger federal emissions requirements for electricity generation.</span></label>
+        <label class="quiz-choice"><input type="radio" name="energy" value="4"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-climate" data-topic="climate" data-title="Climate and the environment" aria-describedby="prompt-climate">
+        <legend>Climate and the environment</legend>
+        <p id="prompt-climate">Which federal climate policy would you prioritize?</p>
+        <a class="caption" href="issues.html#climate" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="climate" value="0"><span>Focus on preparing communities and infrastructure for climate-related risks.</span></label>
+        <label class="quiz-choice"><input type="radio" name="climate" value="1"><span>Fund clean technology and offer incentives for lower-emission alternatives.</span></label>
+        <label class="quiz-choice"><input type="radio" name="climate" value="2"><span>Set stronger limits on greenhouse gas emissions in major sectors.</span></label>
+        <label class="quiz-choice"><input type="radio" name="climate" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-transport" data-topic="transport" data-title="Transportation spending" aria-describedby="prompt-transport">
+        <legend>Transportation spending</legend>
+        <p id="prompt-transport">If the federal transportation budget stayed the same, how would you shift the balance?</p>
+        <a class="caption" href="issues.html#transport" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="transport" value="0"><span>Shift more spending toward roads and bridges.</span></label>
+        <label class="quiz-choice"><input type="radio" name="transport" value="1"><span>Keep roughly the current balance between highways, transit, and other transportation.</span></label>
+        <label class="quiz-choice"><input type="radio" name="transport" value="2"><span>Shift more spending toward public transit and passenger rail.</span></label>
+        <label class="quiz-choice"><input type="radio" name="transport" value="3"><span>Let states and local communities decide how to shift funds based on regional needs.</span></label>
+        <label class="quiz-choice"><input type="radio" name="transport" value="4"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-privacy" data-topic="privacy" data-title="Online privacy" aria-describedby="prompt-privacy">
+        <legend>Online privacy</legend>
+        <p id="prompt-privacy">How should companies be allowed to use personal information for targeted advertising?</p>
+        <a class="caption" href="issues.html#privacy" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="privacy" value="0"><span>Let companies set their own policies if they disclose how they use personal information.</span></label>
+        <label class="quiz-choice"><input type="radio" name="privacy" value="1"><span>Require companies to give people a clear way to opt out.</span></label>
+        <label class="quiz-choice"><input type="radio" name="privacy" value="2"><span>Require companies to get permission before using personal information for targeted ads.</span></label>
+        <label class="quiz-choice"><input type="radio" name="privacy" value="3"><span>Prohibit using sensitive data, such as precise location or health information, for targeted ads even with permission.</span></label>
+        <label class="quiz-choice"><input type="radio" name="privacy" value="4"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-ai" data-topic="ai" data-title="Artificial intelligence" aria-describedby="prompt-ai">
+        <legend>Artificial intelligence</legend>
+        <p id="prompt-ai">What oversight should apply to AI used in decisions such as hiring or lending?</p>
+        <a class="caption" href="issues.html#ai" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="ai" value="0"><span>Enforce existing laws and rely on voluntary AI testing standards.</span></label>
+        <label class="quiz-choice"><input type="radio" name="ai" value="1"><span>Require disclosures and a way for affected people to challenge decisions.</span></label>
+        <label class="quiz-choice"><input type="radio" name="ai" value="2"><span>Require independent testing and regular audits in addition to disclosure and appeals.</span></label>
+        <label class="quiz-choice"><input type="radio" name="ai" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      </section>
+      <section id="world" class="quiz-section" aria-labelledby="world-title">
+        <h2 id="world-title">Trade, defense, and foreign affairs</h2>
+      <fieldset class="quiz-question" id="q-trade" data-topic="trade" data-title="Trade and tariffs" aria-describedby="prompt-trade">
+        <legend>Trade and tariffs</legend>
+        <p id="prompt-trade">Which approach to U.S. import tariffs would you generally prefer?</p>
+        <a class="caption" href="issues.html#trade" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="trade" value="0"><span>Reduce tariffs on most imports.</span></label>
+        <label class="quiz-choice"><input type="radio" name="trade" value="1"><span>Use targeted tariffs for specified industries or trade practices.</span></label>
+        <label class="quiz-choice"><input type="radio" name="trade" value="2"><span>Use broad tariffs across a wide range of imports.</span></label>
+        <label class="quiz-choice"><input type="radio" name="trade" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-defense" data-topic="defense" data-title="Defense spending" aria-describedby="prompt-defense">
+        <legend>Defense spending</legend>
+        <p id="prompt-defense">What should happen to overall defense spending after accounting for inflation?</p>
+        <a class="caption" href="issues.html#defense" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="defense" value="0"><span>Decrease overall spending.</span></label>
+        <label class="quiz-choice"><input type="radio" name="defense" value="1"><span>Keep overall spending approximately level.</span></label>
+        <label class="quiz-choice"><input type="radio" name="defense" value="2"><span>Increase overall spending.</span></label>
+        <label class="quiz-choice"><input type="radio" name="defense" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-alliances" data-topic="alliances" data-title="Alliances and foreign policy" aria-describedby="prompt-alliances">
+        <legend>Alliances and foreign policy</legend>
+        <p id="prompt-alliances">How should the U.S. approach its existing military alliances?</p>
+        <a class="caption" href="issues.html#alliances" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="alliances" value="0"><span>Reduce standing commitments and cooperate more often case by case.</span></label>
+        <label class="quiz-choice"><input type="radio" name="alliances" value="1"><span>Keep existing commitments and emphasize how members share responsibilities.</span></label>
+        <label class="quiz-choice"><input type="radio" name="alliances" value="2"><span>Deepen cooperation and make additional commitments where partners agree.</span></label>
+        <label class="quiz-choice"><input type="radio" name="alliances" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      <fieldset class="quiz-question" id="q-veterans" data-topic="veterans" data-title="Veterans’ health care" aria-describedby="prompt-veterans">
+        <legend>Veterans’ health care</legend>
+        <p id="prompt-veterans">Where should additional veterans’ health funding go first?</p>
+        <a class="caption" href="issues.html#veterans" target="_blank" rel="noopener">Read the issue guide ↗</a>
+        <label class="quiz-choice"><input type="radio" name="veterans" value="0"><span>Expand capacity in VA-operated clinics and hospitals.</span></label>
+        <label class="quiz-choice"><input type="radio" name="veterans" value="1"><span>Expand access to eligible care from community providers.</span></label>
+        <label class="quiz-choice"><input type="radio" name="veterans" value="2"><span>Support both options, with funding based on local wait times and travel distances.</span></label>
+        <label class="quiz-choice"><input type="radio" name="veterans" value="3"><span>It depends, I’m unsure, or none of these fits.</span></label>
+      </fieldset>
+      </section>
+      <p id="quiz-progress" class="caption" role="status">0 of 35 questions answered</p>
+      <div class="actions">
+        <button type="submit" disabled>Show my issue profile</button>
+        <button type="reset" class="secondary">Clear answers</button>
+      </div>
+    </form>
+    <section id="quiz-results" hidden aria-labelledby="profile-title">
+      <h2 id="profile-title" tabindex="-1">Your issue profile</h2>
+      <p id="profile-status" role="status"></p>
+      <div id="profile-answers"></div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <span>Roll Call Field Guide</span>
+    <div><a href="https://www.senate.gov/legislative/HowTo/how_to_votes.htm">About roll calls ↗</a><a href="https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html">Census</a><a href="https://clerk.house.gov/Votes">House Clerk</a><a href="https://www.senate.gov/legislative/votes_new.htm">U.S. Senate</a></div>
+  </footer>
+</body>
+</html>
