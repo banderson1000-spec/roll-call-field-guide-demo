@@ -190,7 +190,7 @@ button:hover:not(:disabled) { filter: brightness(.94); }
 }
 
 
-#housing, #firearms { grid-column: 1 / -1; }
+#housing, #firearms, #immigration { grid-column: 1 / -1; }
 .housing-votes { border-top: 1px solid var(--line); margin-top: 1.25rem; padding-top: 1rem; }
 .housing-votes h4 { font-size: 1.3rem; margin: 0; }
 .housing-votes h5 { font-size: 1rem; margin: 0; }
