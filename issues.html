@@ -56,9 +56,38 @@
       </article>
       <article class="explainer" id="housing">
         <h3>Housing affordability</h3>
-        <p>Housing policy can help renters pay for existing homes, fund lower-cost homes, or change rules that limit where new homes can be built.</p>
-        <p><strong>Explore further.</strong> Would the policy help people immediately, add homes over time, or combine both approaches?</p>
-        <a href="https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants/">HUD on rental assistance ↗</a>
+        <p>Housing costs depend in part on how many homes are available, what households earn, and how much it costs to build or borrow. Federal policy can help renters pay for housing or fund construction and repairs. State and local rules can affect where and what kinds of homes get built.</p>
+        <p><strong>Explore further.</strong> Who would get help now, and how might the proposal change the number or cost of homes over time?</p>
+        <a href="https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants/">HUD on rental assistance &nearr;</a>
+
+        <section class="housing-votes" aria-labelledby="housing-votes-title">
+          <h4 id="housing-votes-title">How did members of Congress vote?</h4>
+          <p class="caption">Choose an example ZIP to see its House and Senate votes. ZIP 08540 overlaps two House districts, so both are shown.</p>
+          <label for="housing-zip">Example ZIP code</label>
+          <select id="housing-zip">
+            <option value="08540">08540 &middot; Princeton area, New Jersey</option>
+            <option value="10001">10001 &middot; Manhattan, New York</option>
+          </select>
+          <div class="housing-bill">
+            <h5>Housing for the 21st Century Act (H.R. 6644)</h5>
+            <p>The bill addressed how homes are built and financed. It included changes to federal programs that support lower-cost housing and loans for manufactured homes.</p>
+            <a href="https://www.congress.gov/bill/119th-congress/house-bill/6644">Bill text and legislative history &nearr;</a>
+          </div>
+          <div class="housing-rolls">
+            <section aria-labelledby="housing-house">
+              <h5 id="housing-house">House &middot; June 23, 2026</h5>
+              <p>The House agreed to the Senate's changes, 358 to 32.</p>
+              <ul id="housing-house-votes" class="housing-members" aria-live="polite"></ul>
+              <a href="https://clerk.house.gov/Votes/2026224">Official House roll call 224 &nearr;</a>
+            </section>
+            <section aria-labelledby="housing-senate">
+              <h5 id="housing-senate">Senate &middot; June 22, 2026</h5>
+              <p>The Senate agreed to the House version with further changes, 85 to 5.</p>
+              <ul id="housing-senate-votes" class="housing-members" aria-live="polite"></ul>
+              <a href="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00182.htm">Official Senate roll call 182 &nearr;</a>
+            </section>
+          </div>
+        </section>
       </article>
       <article class="explainer" id="leave">
         <h3>Paid family and medical leave</h3>
@@ -338,5 +367,7 @@
     <span>Roll Call Field Guide</span>
     <div><a href="https://www.senate.gov/legislative/HowTo/how_to_votes.htm">About roll calls ↗</a><a href="https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html">Census</a><a href="https://clerk.house.gov/Votes">House Clerk</a><a href="https://www.senate.gov/legislative/votes_new.htm">U.S. Senate</a></div>
   </footer>
+  <script src="snapshot.js" defer></script>
+  <script src="housing.js" defer></script>
 </body>
 </html>

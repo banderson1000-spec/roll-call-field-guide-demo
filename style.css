@@ -189,3 +189,20 @@ button:hover:not(:disabled) { filter: brightness(.94); }
   }
 }
 
+
+#housing { grid-column: 1 / -1; }
+.housing-votes { border-top: 1px solid var(--line); margin-top: 1.25rem; padding-top: 1rem; }
+.housing-votes h4 { font-size: 1.3rem; margin: 0; }
+.housing-votes h5 { font-size: 1rem; margin: 0; }
+.housing-votes p { margin: .35rem 0 .65rem; }
+.housing-votes label { display: block; font-weight: 700; margin-bottom: .25rem; }
+.housing-votes select { max-width: 100%; }
+.housing-bill { margin: 1.25rem 0; }
+.housing-rolls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.housing-rolls section { border: 1px solid var(--line); border-radius: .65rem; padding: .85rem; }
+.housing-members { list-style: none; margin: .5rem 0; padding: 0; }
+.housing-members li { border-top: 1px solid var(--line); display: flex; gap: .6rem; justify-content: space-between; padding: .35rem 0; }
+.housing-members strong { flex-shrink: 0; }
+@media (max-width: 640px) {
+  .housing-rolls { grid-template-columns: 1fr; }
+}
