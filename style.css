@@ -190,7 +190,7 @@ button:hover:not(:disabled) { filter: brightness(.94); }
 }
 
 
-#housing { grid-column: 1 / -1; }
+#housing, #firearms { grid-column: 1 / -1; }
 .housing-votes { border-top: 1px solid var(--line); margin-top: 1.25rem; padding-top: 1rem; }
 .housing-votes h4 { font-size: 1.3rem; margin: 0; }
 .housing-votes h5 { font-size: 1rem; margin: 0; }
@@ -206,3 +206,6 @@ button:hover:not(:disabled) { filter: brightness(.94); }
 @media (max-width: 640px) {
   .housing-rolls { grid-template-columns: 1fr; }
 }
+
+.housing-example { margin-top: .85rem; }
+.housing-example summary { cursor: pointer; font-weight: 700; margin-bottom: .45rem; }
